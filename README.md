@@ -1,3 +1,15 @@
+# FORKED FROM
+https://github.com/dmlgzs/StarResonanceDamageCounter
+
+## Changes
+- added pie chart dmg distrubution
+- added dps meter bar
+
+
+
+
+
+
 # 星痕共鸣实时战斗数据统计工具 (Star Resonance Damage Counter)
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-brightgreen.svg)](https://www.gnu.org/licenses/agpl-3.0.txt)
